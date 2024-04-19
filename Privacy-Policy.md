@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Husky **does not** gather any personal information about any user at all.
 
 Any contribution that you make contains, at the commit metadata, your email. Use
