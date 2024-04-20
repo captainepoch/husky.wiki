@@ -1,5 +1,3 @@
-# Contributing to Husky
-
 There are several ways to contribute to Husky.
 
 ## Reporting an issue
