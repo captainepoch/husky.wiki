@@ -1,6 +1,6 @@
 There are several ways to contribute to Husky.
 
-## Reporting an issue
+# Reporting an issue
 
 Issues are managed through the [issue tracker][issue_tracker] at the repository.
 Templates are provided in order to keep a common format for reporting anything.
@@ -19,7 +19,7 @@ Anything not deemed compliant will be removed, and your issue might get deleted.
 
 The platform's ToS are subjected to change anytime.
 
-## Opening a PR
+# Opening a PR
 
 If you want to contribute with code:
 
@@ -54,7 +54,7 @@ A PR will be considered abandoned if the author does not make any change or
 attend any comment **within a month**. Small changes to keep the PR open within
 this period of time will be considered also abandonment.
 
-## Code guidelines
+# Code guidelines
 
 It is required that you pass `ktlint` in the code previous opening a PR. You can
 run the Gradle task `ktlintFormat` from Android Studio or from the CLI:
@@ -63,7 +63,7 @@ run the Gradle task `ktlintFormat` from Android Studio or from the CLI:
 ./gradlew ktlintFormat
 ```
 
-## Documentation
+# Documentation
 
 The documentation is managed through [the wiki][gh_wiki] of the repository. Open
 an issue requesting access if you want to modify it.
