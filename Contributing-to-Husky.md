@@ -25,7 +25,7 @@ If you want to contribute with code:
 
 1. Make a copy (fork) the repository.
 2. Create a branch from the master branch (with a proper name).
-3. Make a PR to the `master` branch.
+3. Make a PR to the `develop` branch.
 
    Keep your branch updated through the revision process. Rebase your branch in
    case you need to update it.
