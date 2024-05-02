@@ -65,7 +65,7 @@ run the Gradle task `ktlintFormat` from Android Studio or from the CLI:
 
 # Translations
 
-Translations are made through [Weblate][husky_weblate].
+Translations are made through [Weblate][weblate].
 
 In order to contribute to translations, you will have to make an account at the
 Weblate site.
@@ -78,3 +78,4 @@ an issue requesting access if you want to modify it.
 [gh_wiki]: https://github.com/captainepoch/husky/wiki
 [issue_tracker]: https://github.com/captainepoch/husky/issues
 [platform_tos]: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+[weblate]: https://hosted.weblate.org/projects/husky/translations/
