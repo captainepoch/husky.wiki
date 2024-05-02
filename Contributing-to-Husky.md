@@ -63,6 +63,13 @@ run the Gradle task `ktlintFormat` from Android Studio or from the CLI:
 ./gradlew ktlintFormat
 ```
 
+# Translations
+
+Translations are made through [Weblate][husky_weblate].
+
+In order to contribute to translations, you will have to make an account at the
+Weblate site.
+
 # Documentation
 
 The documentation is managed through [the wiki][gh_wiki] of the repository. Open
