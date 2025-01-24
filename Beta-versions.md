@@ -12,7 +12,8 @@ considerations:
   consider sensible before submiting it to an issue.
 
   Logs are for development purposes.I am **not** responsible for the information
-  you leak, nor is any Husky contributor. 
+  you leak, nor is any Husky contributor.
+
 - Because it is a **debug** compilation, you might find that, for example,
   uploading media does not work.
 
