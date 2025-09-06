@@ -28,8 +28,4 @@ happens, please, download any of the APKs attached to the tags
 The first beta version released with this scheme is the
 [1.6.0-beta1][1.6.0-beta1].
 
-## What to install
-
-There are two APKs: debug and release. You **must install the APK** over the previous beta version, or like a new APK, otherwise you will not be able to test the application.
-
 [1.6.0-beta1]: https://github.com/captainepoch/husky/releases/tag/1.6.0-beta1
